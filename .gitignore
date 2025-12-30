@@ -1,0 +1,72 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+venv.bak/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test / coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Databases / local data
+*.sqlite3
+*.db
+db/*.db
+
+# Secrets / env
+.env
+.env.*
+secrets.json
+*.key
+*.pem
+*.crt
+
+# Libraries / compiled extensions
+*.so
+*.pyd
+
+# Type checkers / caches
+.mypy_cache/
+.pyre/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Misc
+pip-log.txt
+pip-delete-this-directory.txt
+node_modules/
+
+docs/

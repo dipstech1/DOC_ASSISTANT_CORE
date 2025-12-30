@@ -1,0 +1,4 @@
+Angular is a powerful, open-source development platform and framework, built on TypeScript by Google for building 
+fast, scalable, and complex single-page web applications (SPAs) with a component-based architecture, 
+providing a comprehensive suite of tools like the Angular CLI for productivity and integrated features for routing, 
+forms, and state management
