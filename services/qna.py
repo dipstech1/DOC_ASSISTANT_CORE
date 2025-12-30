@@ -1,7 +1,7 @@
 from db.collections import COLLECTIONS
 from db.db import get_collection
 from bson import ObjectId
-from prompts.qna import QNA_SYSTEM_PROMPT
+from prompts.qna.register import get_qna_prompt
 
 from core.retry import with_retry
 from core.llm_client import llm_call
@@ -15,9 +15,9 @@ async def build_context(doc_id, limit = 3):
      return "\n".join(doc_text)
 
 @with_retry
-async def ask_question(doc_id:str, question):
+async def ask_question(doc_id:str, question, prompt_version = 'v1'):
      context = await build_context(doc_id=doc_id)
-
+     system_prompt = get_qna_prompt(prompt_version)
      print("="*30)
      prompt = f"""
         Question:{question}
@@ -27,7 +27,7 @@ async def ask_question(doc_id:str, question):
      validate_context(prompt=prompt)
 
      messages = [
-          {"role":"system", "content":QNA_SYSTEM_PROMPT},
+          {"role":"system", "content":system_prompt},
           {"role":"user", "content":prompt}
      ]
 
