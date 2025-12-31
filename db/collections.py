@@ -1,4 +1,5 @@
 COLLECTIONS = {
     "DOCUMENTS" : "documents",
-    "CHUNKS" : "chunks"
+    "CHUNKS" : "chunks",
+    "PROMPTS" : "prompts"
 }
